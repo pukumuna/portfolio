@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import imageGsk from '../assets/gkab-new.webp'
+import imageGsk from '../assets/gkab-2026.webp'
 
 export default function Hero() {
   return (
@@ -11,7 +11,7 @@ export default function Hero() {
               <p className="eyebrow"> PORTFOLIO • DÉVELOPPEMENT WEB </p>
 
               <h1> Georges Kabuku <br />
-                <span> Développeur Full-Stack </span>
+                <span> Développeur Web Full-Stack </span>
               </h1>
 
               <p className="lead">
@@ -23,7 +23,7 @@ export default function Hero() {
                 <Link className="btn primary" to="/#projets">  Voir mes projets </Link>
                 <Link className="btn secondary" to="/#contact">  Me contacter  </Link>
                 <a    className="btn secondary"
-                      href={`${import.meta.env.BASE_URL}cv_actualise.pdf`}
+                      href={`${import.meta.env.BASE_URL}CV_Georges_Kabuku_2026.pdf`}
                       target="_blank" rel="noopener noreferrer" > Mon CV </a>
               </div>
 
